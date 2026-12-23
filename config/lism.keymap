@@ -399,7 +399,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp H>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS00";
@@ -411,7 +411,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp C>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS01";
@@ -423,7 +423,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp A>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS02";
@@ -435,7 +435,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp UP>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS03";
@@ -447,7 +447,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp LEFT>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS04";
@@ -459,7 +459,7 @@
             bindings =
                 <&macro_press>,
                 <&kp GLOBE &kp RIGHT>,
-                <&macro_press>,
+                <&macro_release>,
                 <&kp GLOBE>;
 
             label = "IOS05";
