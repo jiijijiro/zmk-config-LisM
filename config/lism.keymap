@@ -141,7 +141,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD07";
             #binding-cells = <0>;
-            bindings = <&mc01>, <&kp LC(LS(F1))>;
+            bindings = <&HT01 2 0>, <&kp LC(LS(F1))>;
 
             tapping-term-ms = <280>;
         };
@@ -267,7 +267,7 @@
         bt2: bt2 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&out OUT_BLE &bt BT_SEL 2 &to 0>;
+            bindings = <&out OUT_BLE &bt BT_SEL 2 &to 4>;
             label = "BT2";
         };
 
