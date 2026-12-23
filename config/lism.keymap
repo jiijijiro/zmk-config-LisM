@@ -590,8 +590,8 @@
 
         layer_1 {
             bindings = <
-&TD07              &HT02 3 0  &HT03 8 0  &mc04     &TD08                                                  &kp N7        &kp N8       &kp N9       &kp COMMA  &TD04
-&TD09              &TD10      &TD11      &TD12     &mt (LCTRL) LC(PG_DN)                                  &mt RCTRL N4  &mt RGUI N5  &mt RALT N6  &TD05      &TD06
+&TD07              &HT02 3 0  &HT03 8 0  &mc04     &TD08                                                  &kp N7        &kp N8       &kp N9       &kp COMMA  &TD05
+&TD09              &TD10      &TD11      &TD12     &mt (LCTRL) LC(PG_DN)                                  &mt RCTRL N4  &mt RGUI N5  &mt RALT N6  &TD04      &TD06
 &mt (LSHFT) LC(Z)  &kp LC(X)  &kp LC(C)  &TD13     &kp LC(B)                                              &kp N1        &kp N2       &kp N3       &kp TAB    &mt RSHFT RET
 &trans             &trans     &trans     &kp UP    &lt 2 RET              &lt 3 SPACE    &lt 3 BACKSPACE  &kp N0        &trans       &trans       &trans     &trans
                               &kp LEFT   &kp DOWN  &kp RIGHT                                              &trans        &trans       &trans
