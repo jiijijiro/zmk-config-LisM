@@ -80,7 +80,7 @@
             #binding-cells = <0>;
             bindings = <&HT00 LANG1 0>, <&us_plus>;
 
-            tapping-term-ms = <280>;
+            tapping-term-ms = <180>;
         };
 
         TD01: TD01 {
@@ -224,7 +224,7 @@
             bindings = <&kp>, <&us_minus>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <280>;
+            tapping-term-ms = <180>;
             flavor = "tap-preferred";
         };
 
