@@ -1,5 +1,3 @@
-#include "../lism-input-processors.dtsi"
-
 / {
     chosen {
         zmk,kscan = &kscan1;
@@ -21,24 +19,32 @@
 // ペリフェラル（split経由）のリスナーを有効化
 &peripheral_listener {
     status = "okay";
-    input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT) &mouse_runtime_input_processor_peripheral>;  
-    // input-processors = 
-    //         <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-    //         <&mouse_runtime_input_processor>,
-    //         <&scroll_runtime_input_processor>;
 };
 
 // セントラルのリスナーを有効化し、deviceを紐付け
+&zip_temp_layer {
+    excluded-positions = <14 16 17 20>;
+};
+
 &central_listener {
     status = "okay";
     device = <&trackball_central>;
-    input-processors = 
-        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT) 
-         &mouse_runtime_input_processor_central>;
-};
 
-&scroll_runtime_input_processor {
-        x-codes = <INPUT_REL_X>;
-		y-codes = <INPUT_REL_Y>;
-		xy-to-scroll-enabled;
+    disable_aml {
+        layers = <1 5>;
+        input-processors = 
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+    };
+
+    input-processors = 
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+        <&zip_temp_layer 9 10000>;
+
+    scroller {
+        layers = <8>;
+        input-processors = 
+            <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
+            <&zip_xy_to_scroll_mapper>,
+            <&zip_scroll_scaler 1 16>;
+    };
 };
