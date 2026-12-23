@@ -78,7 +78,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD00";
             #binding-cells = <0>;
-            bindings = <&us_minus>, <&us_plus>;
+            bindings = <&HT00 LANG1 0>, <&us_plus>;
 
             tapping-term-ms = <280>;
         };
@@ -216,6 +216,16 @@
             bindings = <&kp LC(LG(RIGHT))>, <&kp LC(LG(LA(RIGHT)))>;
 
             tapping-term-ms = <280>;
+        };
+
+        HT00: HT00 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT00";
+            bindings = <&kp>, <&us_minus>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <280>;
+            flavor = "tap-preferred";
         };
 
         HT01: HT01 {
@@ -515,63 +525,68 @@
         };
 
         combo07 {
-            bindings = <&mo 8>;
-            key-positions = <16 17>;
+            bindings = <&kp LG(NON_US_HASH)>;
+            key-positions = <16 15>;
         };
 
         combo08 {
-            bindings = <&mc00>;
-            key-positions = <17 18>;
+            bindings = <&mo 8>;
+            key-positions = <17 16>;
         };
 
         combo09 {
+            bindings = <&mc00>;
+            key-positions = <18 17>;
+        };
+
+        combo10 {
             bindings = <&kp DEL>;
             key-positions = <0 10>;
         };
 
-        combo10 {
+        combo11 {
             bindings = <&DoubleClick>;
             key-positions = <5 15>;
         };
 
-        combo11 {
+        combo12 {
             bindings = <&mkp MB1>;
             key-positions = <6 16>;
         };
 
-        combo12 {
+        combo13 {
             bindings = <&mkp MB2>;
             key-positions = <7 17>;
         };
 
-        combo13 {
+        combo14 {
             bindings = <&kp LEFT>;
-            key-positions = <2 12>;
+            key-positions = <12 2>;
         };
 
-        combo14 {
+        combo15 {
             bindings = <&kp RIGHT>;
             key-positions = <3 13>;
         };
 
-        combo15 {
+        combo16 {
             bindings = <&kp UP>;
             key-positions = <2 3>;
         };
 
-        combo16 {
+        combo17 {
             bindings = <&kp DOWN>;
             key-positions = <12 13>;
         };
 
-        combo17 {
+        combo18 {
             bindings = <&kp HOME>;
             key-positions = <3 4>;
         };
 
-        combo18 {
+        combo19 {
             bindings = <&kp END>;
-            key-positions = <13 14>;
+            key-positions = <3 4>;
         };
     };
 
