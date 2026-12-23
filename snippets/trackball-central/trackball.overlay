@@ -30,7 +30,10 @@
     status = "okay";
     device = <&trackball_central>;
     
-  input-processors = 
+    disable_aml {
+        input-processors = 
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+
     scroller {
         layers = <8>;
         input-processors = 
@@ -38,11 +41,8 @@
             <&zip_xy_to_scroll_mapper>,
             <&zip_scroll_scaler 1 16>;
         };
-
-    disable_aml {
-        layers = <1 5>;
-        input-processors = 
-        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+        
+    layers = <1 5>;
     };
 
   input-processors = 
