@@ -474,6 +474,107 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        combo00 {
+            bindings = <&kp ESC>;
+            key-positions = <0 1>;
+        };
+
+        combo01 {
+            bindings = <&kp TAB>;
+            key-positions = <10 11>;
+        };
+
+        combo02 {
+            bindings = <&kp CAPS>;
+            key-positions = <20 21>;
+        };
+
+        combo03 {
+            bindings = <&mo 8>;
+            key-positions = <34 35>;
+        };
+
+        combo04 {
+            bindings = <&tog 1>;
+            key-positions = <36 37>;
+            layers = <0 1>;
+        };
+
+        combo05 {
+            bindings = <&tog 5>;
+            key-positions = <36 37>;
+            layers = <4 5>;
+        };
+
+        combo06 {
+            bindings = <&mkp MB4>;
+            key-positions = <15 16>;
+        };
+
+        combo07 {
+            bindings = <&mo 8>;
+            key-positions = <16 17>;
+        };
+
+        combo08 {
+            bindings = <&mc00>;
+            key-positions = <17 18>;
+        };
+
+        combo09 {
+            bindings = <&kp DEL>;
+            key-positions = <0 10>;
+        };
+
+        combo10 {
+            bindings = <&DoubleClick>;
+            key-positions = <5 15>;
+        };
+
+        combo11 {
+            bindings = <&mkp MB1>;
+            key-positions = <6 16>;
+        };
+
+        combo12 {
+            bindings = <&mkp MB2>;
+            key-positions = <7 17>;
+        };
+
+        combo13 {
+            bindings = <&kp LEFT>;
+            key-positions = <2 12>;
+        };
+
+        combo14 {
+            bindings = <&kp RIGHT>;
+            key-positions = <3 13>;
+        };
+
+        combo15 {
+            bindings = <&kp UP>;
+            key-positions = <2 3>;
+        };
+
+        combo16 {
+            bindings = <&kp DOWN>;
+            key-positions = <12 13>;
+        };
+
+        combo17 {
+            bindings = <&kp HOME>;
+            key-positions = <3 4>;
+        };
+
+        combo18 {
+            bindings = <&kp END>;
+            key-positions = <13 14>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
