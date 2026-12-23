@@ -653,7 +653,7 @@
 &kp Q        &kp W        &kp E           &kp R           &kp T                                &kp Y       &kp U        &kp I       &kp O        &kp P
 &mt LANG1 A  &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LGUI G                           &mt RGUI H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
 &mt LSHFT Z  &kp X        &kp C           &kp V           &kp B                                &kp N       &kp M        &TD01       &TD02        &TD03
-&trans       &trans       &trans          &mmv MOVE_UP    &kp LG(LC(Q))    &ios00    &kp BSPC  &kp TAB     &trans       &trans      &trans       &trans
+&trans       &trans       &trans          &mmv MOVE_UP    &kp LC(LG(Q))    &ios00    &kp BSPC  &kp TAB     &trans       &trans      &trans       &trans
                           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans      &trans       &trans
             >;
         };
