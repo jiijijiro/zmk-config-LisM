@@ -522,11 +522,13 @@
         combo06 {
             bindings = <&mkp MB4>;
             key-positions = <15 16>;
+            layers = <0 1>;
         };
 
         combo07 {
             bindings = <&kp LG(NON_US_HASH)>;
             key-positions = <16 15>;
+            layers = <4 5>;
         };
 
         combo08 {
@@ -586,7 +588,7 @@
 
         combo19 {
             bindings = <&kp END>;
-            key-positions = <3 4>;
+            key-positions = <13 14>;
         };
     };
 
