@@ -397,5 +397,65 @@
                           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans       &trans      &trans
             >;
         };
+
+        layer_4 {
+            bindings = <
+&lt 0 Q      &lt 0 W      &lt 0 E     &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
+&mt LANG1 A  &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LCTRL G                                  &mt RCTRL H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C       &kp V       &kp B                                        &kp N        &kp M       &TD01       &TD02        &TD03
+&trans       &trans       &trans      &kp UP      &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &kp TAB      &trans      &trans      &trans       &trans
+                          &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
+            >;
+        };
+
+        layer_5 {
+            bindings = <
+&trans     &trans  &trans    &trans    &trans                                     &kp N7     &kp N8    &kp N9    &kp COMMA  &TD04
+&kp A      &kp S   &kp LALT  &kp LGUI  &kp LCTRL                                  &kp RCTRL  &kp RGUI  &kp RALT  &TD05      &TD06
+&kp LSHFT  &kp X   &kp C     &kp V     &kp B                                      &kp N1     &kp N2    &kp N3    &kp TAB    &mt RSHFT RET
+&trans     &trans  &trans    &kp UP    &lt 0 RET  &lt 0 SPACE    &lt 0 BACKSPACE  &kp N0     &trans    &trans    &trans     &trans
+                   &kp LEFT  &kp DOWN  &kp RIGHT                                  &trans     &trans    &trans
+            >;
+        };
+
+        layer_6 {
+            bindings = <
+&trans         &kp F2   &kp F3          &kp F4          &kp F5                             &kp LS(N6)  &kp LS(N8)  &kp LS(N9)  &kp LS(RBKT)  &kp LS(NON_US_HASH)
+&kp F6         &kp F7   &mt LALT F8     &mt LGUI F9     &mt LCTRL F10                      &kp LS(N4)  &kp LS(N5)  &kp EQUAL   &kp RBKT      &kp NON_US_HASH
+&mt LSHFT F11  &kp F12  &trans          &trans          &trans                             &kp LS(N1)  &kp LBKT    &kp LS(N3)  &kp LS(LBKT)  &kp LS(EQUAL)
+&trans         &trans   &trans          &msc SCRL_UP    &trans           &trans    &trans  &trans      &trans      &trans      &trans        &trans
+                        &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT                    &trans      &trans      &trans
+            >;
+        };
+
+        layer_7 {
+            bindings = <
+&kp Q        &kp W        &kp E           &kp R           &kp T                                &kp Y        &kp U       &kp I       &kp O        &kp P
+&mt LANG1 A  &mt LANG2 S  &mt LALT D      &mt LGUI F      &mt LCTRL G                          &mt RCTRL H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &kp B                                &kp N        &kp M       &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &kp BSPC  &kp TAB      &trans      &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans       &trans      &trans
+            >;
+        };
+
+        layer_8 {
+            bindings = <
+&bt0          &bt1    &bt2          &bt3          &bt4                                      &trans          &trans    &trans    &trans  &bt BT_CLR_ALL
+&out OUT_USB  &trans  &kp LALT      &kp LGUI      &kp LCTRL                                 &kp RCTRL       &kp RGUI  &kp RALT  &trans  &bt BT_CLR
+&kp LSHFT     &trans  &trans        &trans        &trans                                    &trans          &trans    &trans    &trans  &kp RSHFT
+&trans        &trans  &trans        &kp C_VOL_UP  &trans        &bootloader    &bootloader  &studio_unlock  &trans    &trans    &trans  &trans
+                      &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                              &trans          &trans    &trans
+            >;
+        };
+
+        layer_9 {
+            bindings = <
+&trans     &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &kp LCTRL                    &trans  &mkp MB1  &mkp MB2  &trans  &trans
+&kp LSHFT  &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans    &trans    &trans  &trans
+                   &trans  &trans  &trans                       &trans  &trans    &trans
+            >;
+        };
     };
 };
