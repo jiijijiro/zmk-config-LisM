@@ -1,7 +1,14 @@
+#include "../lism-input-processors.dtsi"
+
 / {
     chosen {
         zmk,kscan = &kscan1;
     };
+};
+
+// オートマウスレイヤー(Layer 9)の設定：ポジション16, 17以外を押したら即解除
+&zip_temp_layer {
+    excluded-positions = <14 16 17 20>;
 };
 
 &spi0 {
@@ -16,43 +23,51 @@
     };
 };
 
-// ペリフェラル（split経由）のリスナーを有効化
+// ペリフェラル（split経由）のリスナー
 &peripheral_listener {
     status = "okay";
-};
+    input-processors = <
+        &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+        &mouse_runtime_input_processor_peripheral
+    >;
 
-// セントラルのリスナーを有効化し、deviceを紐付け
-&zip_temp_layer {
-    excluded-positions = <14 16 17 20>;
-};
-
-&scroller {
-    layers = <8>;
-    input-processors = 
-        <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
-        <&zip_xy_to_scroll_mapper>,
-        <&zip_scroll_scaler 1 16>;
+    // レイヤー1と5以外（0, 2, 3, 4, 6, 7, 8, 9）でオートマウス有効
+    aml_peripheral {
+        layers = <0 2 3 4 6 7 8 9>;
+        input-processors = <&zip_temp_layer 9 10000>;
     };
-        
+
+    // レイヤー8でスクロール有効
+    scroll_peripheral {
+        layers = <8>;
+        input-processors = <&scroll_runtime_input_processor>;
+    };
+};
+
+// セントラルのリスナー
 &central_listener {
     status = "okay";
     device = <&trackball_central>;
-    
-    disable_aml {
-        layers = <1 5>;
-        input-processors = 
-        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+    input-processors = <
+        &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
+        &mouse_runtime_input_processor_central
+    >;
+
+    // レイヤー1と5以外（0, 2, 3, 4, 6, 7, 8, 9）でオートマウス有効
+    aml_central {
+        layers = <0 2 3 4 6 7 8 9>;
+        input-processors = <&zip_temp_layer 9 10000>;
     };
 
-    input-processors = 
-        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
-        <&zip_temp_layer 9 10000>;
-
-    scroller {
+    // レイヤー8でスクロール有効
+    scroll_central {
         layers = <8>;
-        input-processors = 
-            <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
-            <&zip_xy_to_scroll_mapper>,
-            <&zip_scroll_scaler 1 16>;
-        };
+        input-processors = <&scroll_runtime_input_processor>;
+    };
+};
+
+&scroll_runtime_input_processor {
+    x-codes = <INPUT_REL_X>;
+    y-codes = <INPUT_REL_Y>;
+    xy-to-scroll-enabled;
 };
