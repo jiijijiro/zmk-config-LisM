@@ -6,11 +6,6 @@
     };
 };
 
-// オートマウスレイヤー(Layer 9)の設定：ポジション16, 17以外を押したら即解除
-&zip_temp_layer {
-    excluded-positions = <14 16 17 20>;
-};
-
 &spi0 {
     status = "okay";
 
@@ -23,51 +18,49 @@
     };
 };
 
-// ペリフェラル（split経由）のリスナー
+// ペリフェラル（split経由）のリスナーを有効化
 &peripheral_listener {
     status = "okay";
-    input-processors = <
-        &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-        &mouse_runtime_input_processor_peripheral
-    >;
-
-    // レイヤー1と5以外（0, 2, 3, 4, 6, 7, 8, 9）でオートマウス有効
-    aml_peripheral {
-        layers = <0 2 3 4 6 7 8 9>;
-        input-processors = <&zip_temp_layer 9 10000>;
-    };
-
-    // レイヤー8でスクロール有効
-    scroll_peripheral {
-        layers = <8>;
-        input-processors = <&scroll_runtime_input_processor>;
-    };
+    input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT) &mouse_runtime_input_processor_peripheral>;  
+    // input-processors = 
+    //         <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
+    //         <&mouse_runtime_input_processor>,
+    //         <&scroll_runtime_input_processor>;
 };
 
-// セントラルのリスナー
+// セントラルのリスナーを有効化し、deviceを紐付け
+&zip_temp_layer {
+    excluded-positions = <14 16 17 20>;
+};
+
 &central_listener {
     status = "okay";
     device = <&trackball_central>;
-    input-processors = <
-        &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-        &mouse_runtime_input_processor_central
-    >;
 
-    // レイヤー1と5以外（0, 2, 3, 4, 6, 7, 8, 9）でオートマウス有効
-    aml_central {
-        layers = <0 2 3 4 6 7 8 9>;
-        input-processors = <&zip_temp_layer 9 10000>;
+    // 全レイヤー共通のカーソル反転処理（レイヤー8以外）
+    // ※レイヤー8だけX軸のみ反転させているため、ここでは全レイヤー共通処理は書かないか、各ノードで指定します
+
+    // レイヤー1と5：カーソル移動のみ（オートマウスなし）
+    normal_cursor {
+        layers = <1 5>;
+        input-processors = 
+            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
     };
 
-    // レイヤー8でスクロール有効
-    scroll_central {
+    // レイヤー1, 5, 8以外：カーソル反転 ＋ オートマウス(Layer 9)有効
+    enable_aml {
+        layers = <0 2 3 4 6 7 9>;
+        input-processors = 
+            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+            <&zip_temp_layer 9 10000>;
+    };
+
+    // レイヤー8：スクロール専用
+    scroller {
         layers = <8>;
-        input-processors = <&scroll_runtime_input_processor>;
+        input-processors = 
+            <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
+            <&zip_xy_to_scroll_mapper>,
+            <&zip_scroll_scaler 1 16>;
     };
-};
-
-&scroll_runtime_input_processor {
-    x-codes = <INPUT_REL_X>;
-    y-codes = <INPUT_REL_Y>;
-    xy-to-scroll-enabled;
 };
