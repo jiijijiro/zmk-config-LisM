@@ -579,17 +579,17 @@
 
         combo17 {
             bindings = <&DoubleClick>;
-            key-positions = <15 25>;
+            key-positions = <15 5>;
         };
 
         combo18 {
             bindings = <&mkp MB1>;
-            key-positions = <16 26>;
+            key-positions = <16 6>;
         };
 
         combo19 {
             bindings = <&mkp MB2>;
-            key-positions = <17 27>;
+            key-positions = <17 7>;
         };
     };
 
