@@ -474,6 +474,14 @@
 
             label = "IOS05";
         };
+
+        DoubleClick: DoubleClick {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&mkp MB1>, <&macro_wait_time 25>, <&mkp MB1>;
+
+            label = "DOUBLECLICK";
+        };
     };
 
     combos {
@@ -495,7 +503,7 @@
         };
 
         combo03 {
-            bindings = <&lt 8 RET>;
+            bindings = <&lt 8 TAB>;
             key-positions = <34 35>;
         };
 
@@ -526,6 +534,7 @@
         combo08 {
             bindings = <&mo 8>;
             key-positions = <17 16>;
+            layers = <0 4>;
         };
 
         combo09 {
@@ -567,6 +576,21 @@
             bindings = <&kp END>;
             key-positions = <13 14>;
         };
+
+        combo17 {
+            bindings = <&DoubleClick>;
+            key-positions = <15 25>;
+        };
+
+        combo18 {
+            bindings = <&mkp MB1>;
+            key-positions = <16 26>;
+        };
+
+        combo19 {
+            bindings = <&mkp MB2>;
+            key-positions = <17 27>;
+        };
     };
 
     keymap {
@@ -577,7 +601,7 @@
 &lt 2 Q      &lt 3 W      &lt 8 E     &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
 &mt LANG1 A  &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LCTRL G                                  &mt RCTRL H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
 &mt LSHFT Z  &kp X        &kp C       &kp V       &kp B                                        &kp N        &kp M       &TD01       &TD02        &TD03
-&trans       &trans       &trans      &kp UP      &lt 2 LANG2  &lt 1 SPACE    &lt 1 BACKSPACE  &kp LANG1    &trans      &trans      &trans       &trans
+&trans       &trans       &trans      &kp UP      &lt 2 RET    &lt 1 SPACE    &lt 1 BACKSPACE  &kp TAB      &trans      &trans      &trans       &trans
                           &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
             >;
         };
@@ -659,16 +683,6 @@
 &kp LSHFT     &trans  &trans        &trans        &trans                                    &trans          &trans    &trans    &trans  &kp RSHFT
 &trans        &trans  &trans        &kp C_VOL_UP  &trans        &bootloader    &bootloader  &studio_unlock  &trans    &trans    &trans  &trans
                       &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                              &trans          &trans    &trans
-            >;
-        };
-
-        layer_9 {
-            bindings = <
-&trans     &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
-&trans     &trans  &trans  &trans  &kp LCTRL                    &trans  &mkp MB1  &mkp MB2  &trans  &trans
-&kp LSHFT  &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
-&trans     &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans    &trans    &trans  &trans
-                   &trans  &trans  &trans                       &trans  &trans    &trans
             >;
         };
     };
