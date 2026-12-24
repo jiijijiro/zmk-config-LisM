@@ -474,14 +474,6 @@
 
             label = "IOS05";
         };
-
-        DoubleClick: DoubleClick {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&mkp MB1>, <&macro_wait_time 25>, <&mkp MB1>;
-
-            label = "DOUBLECLICK";
-        };
     };
 
     combos {
@@ -532,63 +524,58 @@
         };
 
         combo08 {
-            bindings = <&mo 8>;
+            bindings = <&mkp MB1>;
             key-positions = <17 16>;
         };
 
         combo09 {
-            bindings = <&mc00>;
+            bindings = <&mkp MB2>;
             key-positions = <18 17>;
         };
 
         combo10 {
+            bindings = <&mo 8>;
+            key-positions = <18 17 16>;
+        };
+
+        combo11 {
+            bindings = <&mc00>;
+            key-positions = <19 18>;
+        };
+
+        combo12 {
             bindings = <&kp DEL>;
             key-positions = <0 10>;
         };
 
-        combo11 {
+        combo13 {
             bindings = <&kp LEFT>;
             key-positions = <2 12>;
         };
 
-        combo12 {
-            bindings = <&kp RIGHT>;
-            key-positions = <3 13>;
-        };
-
-        combo13 {
-            bindings = <&kp UP>;
-            key-positions = <2 3>;
-        };
-
         combo14 {
-            bindings = <&kp DOWN>;
-            key-positions = <12 13>;
+            bindings = <&kp RIGHT>;
+            key-positions = <13 3>;
         };
 
         combo15 {
-            bindings = <&kp HOME>;
-            key-positions = <3 4>;
+            bindings = <&kp UP>;
+            key-positions = <3 2>;
         };
 
         combo16 {
-            bindings = <&kp END>;
-            key-positions = <13 14>;
+            bindings = <&kp DOWN>;
+            key-positions = <13 12>;
         };
 
         combo17 {
-            bindings = <&DoubleClick>;
-            key-positions = <15 5>;
+            bindings = <&kp HOME>;
+            key-positions = <4 3>;
         };
 
         combo18 {
-            bindings = <&mkp MB1>;
-            key-positions = <16 6>;
-        };
-
-        combo19 {
-            bindings = <&mkp MB2>;
-            key-positions = <17 7>;
+            bindings = <&kp END>;
+            key-positions = <13 14>;
         };
     };
 
