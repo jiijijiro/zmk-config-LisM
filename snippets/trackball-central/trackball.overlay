@@ -37,29 +37,22 @@
     status = "okay";
     device = <&trackball_central>;
 
-    // 全レイヤー共通のカーソル反転処理（レイヤー8以外）
-    // ※レイヤー8だけX軸のみ反転させているため、ここでは全レイヤー共通処理は書かないか、各ノードで指定します
+    // 1. 全レイヤー共通の基本処理（X/Y反転）
+    input-processors = 
+        <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
 
-    // レイヤー1と5：カーソル移動のみ（オートマウスなし）
-    normal_cursor {
-        layers = <1 5>;
-        input-processors = 
-            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
-    };
-
-    // レイヤー1, 5, 8以外：カーソル反転 ＋ オートマウス(Layer 9)有効
+    // 2. レイヤー1, 5, 8以外でオートマウス(Layer 9)を有効化
     enable_aml {
         layers = <0 2 3 4 6 7 9>;
-        input-processors = 
-            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
-            <&zip_temp_layer 9 10000>;
+        input-processors = <&zip_temp_layer 9 10000>;
     };
 
-    // レイヤー8：スクロール専用
+    // 3. レイヤー8：スクロール専用
+    // ※トップレベルで既にX/Y反転がかかっているため、Y軸を再度反転させて元に戻し（＝結果的にX軸のみ反転）、スクロールに変換します
     scroller {
         layers = <8>;
         input-processors = 
-            <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>,
+            <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             <&zip_xy_to_scroll_mapper>,
             <&zip_scroll_scaler 1 16>;
     };
