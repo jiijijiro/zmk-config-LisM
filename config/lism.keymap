@@ -547,46 +547,31 @@
         };
 
         combo11 {
-            bindings = <&DoubleClick>;
-            key-positions = <5 15>;
+            bindings = <&kp LEFT>;
+            key-positions = <2 12>;
         };
 
         combo12 {
-            bindings = <&mkp MB1>;
-            key-positions = <6 16>;
-        };
-
-        combo13 {
-            bindings = <&mkp MB2>;
-            key-positions = <7 17>;
-        };
-
-        combo14 {
-            bindings = <&kp LEFT>;
-            key-positions = <12 2>;
-        };
-
-        combo15 {
             bindings = <&kp RIGHT>;
             key-positions = <3 13>;
         };
 
-        combo16 {
+        combo13 {
             bindings = <&kp UP>;
             key-positions = <2 3>;
         };
 
-        combo17 {
+        combo14 {
             bindings = <&kp DOWN>;
             key-positions = <12 13>;
         };
 
-        combo18 {
+        combo15 {
             bindings = <&kp HOME>;
             key-positions = <3 4>;
         };
 
-        combo19 {
+        combo16 {
             bindings = <&kp END>;
             key-positions = <13 14>;
         };
