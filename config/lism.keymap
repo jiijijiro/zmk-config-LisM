@@ -534,7 +534,6 @@
         combo08 {
             bindings = <&mo 8>;
             key-positions = <17 16>;
-            layers = <0 4>;
         };
 
         combo09 {
