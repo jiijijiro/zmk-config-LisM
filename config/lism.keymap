@@ -123,7 +123,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD05";
             #binding-cells = <0>;
-            bindings = <&kp KP_ASTERISK>, <&kp KP_SLASH>;
+            bindings = <&mt LANG1 KP_MINUS>, <&kp KP_PLUS>;
 
             tapping-term-ms = <280>;
         };
@@ -132,7 +132,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD06";
             #binding-cells = <0>;
-            bindings = <&mt LANG1 KP_MINUS>, <&kp KP_PLUS>;
+            bindings = <&mt LSHFT KP_SLASH>, <&kp KP_ASTERISK>;
 
             tapping-term-ms = <280>;
         };
@@ -594,9 +594,9 @@
 
         layer_1 {
             bindings = <
-&TD07              &HT02 3 0  &HT03 8 0  &mc04     &TD08                                                  &kp N7  &kp N8  &kp N9  &kp COMMA  &TD05
-&TD09              &TD10      &TD11      &TD12     &mt (LCTRL) LC(PG_DN)                                  &kp N4  &kp N5  &kp N6  &TD04      &TD06
-&mt (LSHFT) LC(Z)  &kp LC(X)  &kp LC(C)  &TD13     &kp LC(B)                                              &kp N1  &kp N2  &kp N3  &kp TAB    &mt RSHFT RET
+&TD07              &HT02 3 0  &HT03 8 0  &mc04     &TD08                                                  &kp N7  &kp N8  &kp N9  &kp TAB    &kp ENTER
+&TD09              &TD10      &TD11      &TD12     &mt (LCTRL) LC(PG_DN)                                  &kp N4  &kp N5  &kp N6  &kp COMMA  &TD05
+&mt (LSHFT) LC(Z)  &kp LC(X)  &kp LC(C)  &TD13     &kp LC(B)                                              &kp N1  &kp N2  &kp N3  &TD04      &TD06
 &trans             &trans     &trans     &kp UP    &lt 2 RET              &lt 3 SPACE    &lt 3 BACKSPACE  &kp N0  &trans  &trans  &trans     &trans
                               &kp LEFT   &kp DOWN  &kp RIGHT                                              &trans  &trans  &trans
             >;
@@ -634,11 +634,11 @@
 
         layer_5 {
             bindings = <
-&mo 6              &mo 7      &mo 8             &trans           &trans                                          &kp N7  &kp N8  &kp N9  &kp COMMA  &TD05
-&kp LG(A)          &kp LG(S)  &mt (LALT) LG(D)  &mt LCTRL PG_UP  &mt LGUI PG_DN                                  &kp H   &kp J   &kp K   &TD04      &TD06
-&mt (LSHFT) LG(Z)  &kp LG(X)  &kp LG(C)         &kp LG(V)        &kp LG(B)                                       &kp N1  &kp N2  &kp N3  &kp TAB    &mt RSHFT RET
-&trans             &trans     &trans            &kp UP           &lt 6 RET       &lt 7 SPACE    &lt 7 BACKSPACE  &kp N0  &trans  &trans  &trans     &trans
-                              &kp LEFT          &kp DOWN         &kp RIGHT                                       &trans  &trans  &trans
+&mo 6              &mo 7              &mo 8             &trans           &trans                                          &kp N7  &kp N8  &kp N9  &kp TAB          &kp ENTER
+&mt (LANG1) LG(A)  &mt (LANG2) LG(S)  &mt (LALT) LG(D)  &mt LCTRL PG_UP  &mt LGUI PG_DN                                  &kp H   &kp J   &kp K   &mt LANG2 COMMA  &TD05
+&mt (LSHFT) LG(Z)  &kp LG(X)          &kp LG(C)         &kp LG(V)        &kp LG(B)                                       &kp N1  &kp N2  &kp N3  &TD04            &TD06
+&trans             &trans             &trans            &kp UP           &lt 6 RET       &lt 7 SPACE    &lt 7 BACKSPACE  &kp N0  &trans  &trans  &trans           &trans
+                                      &kp LEFT          &kp DOWN         &kp RIGHT                                       &trans  &trans  &trans
             >;
         };
 
