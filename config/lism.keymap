@@ -525,12 +525,12 @@
 
         combo08 {
             bindings = <&mkp MB1>;
-            key-positions = <17 16>;
+            key-positions = <16 17>;
         };
 
         combo09 {
             bindings = <&mkp MB2>;
-            key-positions = <18 17>;
+            key-positions = <17 18>;
         };
 
         combo10 {
@@ -669,6 +669,16 @@
 &kp LSHFT     &trans  &trans        &trans        &trans                                    &trans          &trans    &trans    &trans  &kp RSHFT
 &trans        &trans  &trans        &kp C_VOL_UP  &trans        &bootloader    &bootloader  &studio_unlock  &trans    &trans    &trans  &trans
                       &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                              &trans          &trans    &trans
+            >;
+        };
+
+        layer_9 {
+            bindings = <
+&trans     &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &kp LCTRL                    &trans  &mkp MB1  &mkp MB2  &trans  &trans
+&kp LSHFT  &trans  &trans  &trans  &trans                       &trans  &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans    &trans    &trans  &trans
+                   &trans  &trans  &trans                       &trans  &trans    &trans
             >;
         };
     };
