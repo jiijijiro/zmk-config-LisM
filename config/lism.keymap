@@ -77,7 +77,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD00";
             #binding-cells = <0>;
-            bindings = <&us_minus>, <&us_plus>;
+            bindings = <&HT00 LANG1 0>, <&us_plus>;
 
             tapping-term-ms = <300>;
         };
@@ -113,7 +113,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD04";
             #binding-cells = <0>;
-            bindings = <&kp KP_MINUS>, <&kp KP_PLUS>;
+            bindings = <&mt LANG1 KP_MINUS>, <&kp KP_PLUS>;
 
             tapping-term-ms = <300>;
         };
@@ -131,7 +131,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD06";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&HT01 2 0>, <&kp LC(LS(F1))>;
 
             tapping-term-ms = <300>;
         };
@@ -140,7 +140,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD07";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mc05>, <&mc06>;
 
             tapping-term-ms = <300>;
         };
@@ -149,7 +149,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD08";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt (LANG1) LC(A)>, <&mc09>;
 
             tapping-term-ms = <300>;
         };
@@ -158,7 +158,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD09";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt (LANG2) LC(S)>, <&mc10>;
 
             tapping-term-ms = <300>;
         };
@@ -167,7 +167,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD10";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt (LALT) LC(D)>, <&mc11>;
 
             tapping-term-ms = <300>;
         };
@@ -176,7 +176,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD11";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt (LGUI) LC(PG_UP)>, <&mc07>;
 
             tapping-term-ms = <300>;
         };
@@ -185,7 +185,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD12";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp LC(V)>, <&mc08>;
 
             tapping-term-ms = <300>;
         };
@@ -194,7 +194,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD13";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp LC(LG(LEFT))>, <&kp LC(LG(LA(LEFT)))>;
 
             tapping-term-ms = <300>;
         };
@@ -203,9 +203,49 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD14";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp LC(LG(RIGHT))>, <&kp LC(LG(LA(RIGHT)))>;
 
             tapping-term-ms = <300>;
+        };
+
+        HT00: HT00 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT00";
+            bindings = <&kp>, <&us_minus>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+        };
+
+        HT01: HT01 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT01";
+            bindings = <&mo>, <&mc01>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            flavor = "tap-preferred";
+        };
+
+        HT02: HT02 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT02";
+            bindings = <&mo>, <&mc02>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            flavor = "tap-preferred";
+        };
+
+        HT03: HT03 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HT03";
+            bindings = <&mo>, <&mc03>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            flavor = "tap-preferred";
         };
     };
 
@@ -514,7 +554,7 @@
 
         layer_1 {
             bindings = <
-&TD06              &trans         &trans     &trans    &TD07                                                  &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
+&TD06              &HT02 3 0      &HT03 8 0  &mc04     &TD07                                                  &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
 &TD08              &TD09          &TD10      &TD11     &mt (LCTRL) LC(PG_DN)                                  &mt RCTRL N4  &mt RGUI N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
 &mt (LSHFT) LC(Z)  &lt (2) LC(X)  &kp LC(C)  &TD12     &mt (CAPS) LC(B)                                       &kp N1        &kp N2       &kp N3       &TD02            &TD05
 &trans             &trans         &trans     &kp UP    &lt 2 RET              &lt 3 SPACE    &lt 3 BACKSPACE  &lt 9 N0      &trans       &trans       &trans           &trans
@@ -556,7 +596,7 @@
             bindings = <
 &mo 6              &mo 7              &mo 8             &trans             &trans                                            &kp N7       &kp N8        &kp N9       &kp TAB          &kp ENTER
 &mt (LANG1) LG(A)  &mt (LANG2) LG(S)  &mt (LALT) LG(D)  &mt (LCTRL) LG(F)  &mt (LGUI) LG(A)                                  &mt RGUI N4  &mt RCTRL N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
-&mt (LSHFT) LG(Z)  &kp LG(X)          &kp LG(C)         &kp LG(V)          &mt (CAPS) LG(B)                                  &kp N1       &kp N2        &kp N3       &TD02            &TD05
+&mt (LSHFT) LG(Z)  &lt (6) LG(X)      &kp LG(C)         &kp LG(V)          &mt (CAPS) LG(B)                                  &kp N1       &kp N2        &kp N3       &TD02            &TD05
 &trans             &trans             &trans            &kp UP             &lt 6 RET         &lt 7 SPACE    &lt 7 BACKSPACE  &lt 9 N0     &trans        &trans       &trans           &trans
                                       &kp LEFT          &kp DOWN           &kp RIGHT                                         &trans       &trans        &trans
             >;
@@ -585,7 +625,7 @@
         layer_8 {
             bindings = <
 &bt00         &bt01   &bt02         &bt03         &bt04                                       &bt00           &bt01   &bt02   &bt03   &bt04
-&out OUT_USB  &trans  &kp LALT      &kp LGUI      &kp LCTRL                                   &trans          &trans  &trans  &trans  &out OUT_USB
+&out OUT_USB  &trans  &kp LALT      &kp LGUI      &kp LCTRL                                   &kp RCTRL       &trans  &trans  &trans  &out OUT_USB
 &kp LSHFT     &trans  &trans        &trans        &trans                                      &bt BT_CLR      &trans  &trans  &trans  &bt BT_CLR_ALL
 &trans        &trans  &trans        &kp C_VOL_UP  &studio_unlock  &bootloader    &bootloader  &studio_unlock  &trans  &trans  &trans  &trans
                       &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                                &trans          &trans  &trans
