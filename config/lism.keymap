@@ -524,23 +524,23 @@
         };
 
         combo08 {
-            bindings = <&mkp MB1>;
+            bindings = <&mo 8>;
             key-positions = <16 17>;
         };
 
         combo09 {
-            bindings = <&mkp MB2>;
-            key-positions = <17 18>;
+            bindings = <&mc00>;
+            key-positions = <18 19>;
         };
 
         combo10 {
-            bindings = <&mo 8>;
-            key-positions = <18 17 16>;
+            bindings = <&kp SPACE>;
+            key-positions = <8 9>;
         };
 
         combo11 {
-            bindings = <&mc00>;
-            key-positions = <19 18>;
+            bindings = <&none>;
+            key-positions = <>;
         };
 
         combo12 {
