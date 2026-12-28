@@ -5,9 +5,7 @@
 #include <behaviors/default_layer.dtsi>
 #include <dt-bindings/zmk_behavior_default_layer/default_layer.h>
 #include <behaviors.dtsi>
-#include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 
 &mt {
@@ -142,10 +140,10 @@
 
         layer_0 {
             bindings = <
-&lt 0 Q      &lt 0 W      &lt 0 E     &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
+&lt 2 Q      &lt 3 W      &lt 8 E     &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
 &kp A        &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LANG1 G                                  &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &lt 0 X      &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
-&trans       &trans       &trans      &kp UP      &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans      &trans      &trans       &trans
+&mt LSHFT Z  &lt 2 X      &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
+&trans       &trans       &trans      &kp UP      &lt 2 RET    &lt 1 SPACE    &lt 1 BACKSPACE  &lt 9 RET    &trans      &trans      &trans       &trans
                           &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
             >;
         };
@@ -155,7 +153,7 @@
 &trans     &trans  &trans    &trans    &trans                                     &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
 &trans     &trans  &kp LALT  &kp LGUI  &trans                                     &mt LANG1 N4  &mt RGUI N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
 &kp LSHFT  &trans  &trans    &trans    &kp LCTRL                                  &mt RCTRL N1  &kp N2       &kp N3       &TD02            &TD05
-&trans     &trans  &trans    &kp UP    &lt 0 RET  &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 N0      &trans       &trans       &trans           &trans
+&trans     &trans  &trans    &kp UP    &lt 2 RET  &lt 3 SPACE    &lt 3 BACKSPACE  &lt 9 N0      &trans       &trans       &trans           &trans
                    &kp LEFT  &kp DOWN  &kp RIGHT                                  &trans        &trans       &trans
             >;
         };
@@ -172,20 +170,20 @@
 
         layer_3 {
             bindings = <
-&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U       &kp I       &kp O        &kp P
-&kp A        &mt LANG2 S  &mt LALT D      &mt LGUI F      &mt LANG1 G                        &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LCTRL B                        &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
-&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans      &trans      &trans       &trans
-                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans      &trans
+&kp Q        &kp W        &kp E           &kp R           &kp T                                &kp Y        &kp U       &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D      &mt LGUI F      &mt LANG1 G                          &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LCTRL B                          &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &kp BSPC  &kp ENTER    &trans      &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans       &trans      &trans
             >;
         };
 
         layer_4 {
             bindings = <
-&lt 0 Q      &lt 0 W      &lt 0 E     &kp R        &kp T                                        &kp Y        &kp U        &kp I       &kp O        &kp P
+&lt 6 Q      &lt 7 W      &lt 8 E     &kp R        &kp T                                        &kp Y        &kp U        &kp I       &kp O        &kp P
 &kp A        &mt LANG2 S  &mt LALT D  &mt LCTRL F  &mt LANG1 G                                  &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &lt 0 X      &kp C       &kp V        &mt LGUI B                                   &mt RGUI N   &kp M        &TD01       &TD02        &TD03
-&trans       &trans       &trans      &kp UP       &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans       &trans      &trans       &trans
+&mt LSHFT Z  &lt 6 X      &kp C       &kp V        &mt LGUI B                                   &mt RGUI N   &kp M        &TD01       &TD02        &TD03
+&trans       &trans       &trans      &kp UP       &lt 6 RET    &lt 5 SPACE    &lt 5 BACKSPACE  &lt 9 RET    &trans       &trans      &trans       &trans
                           &kp LEFT    &kp DOWN     &kp RIGHT                                    &trans       &trans       &trans
             >;
         };
@@ -195,38 +193,38 @@
 &trans     &trans  &trans    &trans     &trans                                     &kp N7        &kp N8        &kp N9       &kp TAB          &kp ENTER
 &trans     &trans  &kp LALT  &kp LCTRL  &trans                                     &mt LANG1 N4  &mt RCTRL N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
 &kp LSHFT  &trans  &trans    &trans     &kp LGUI                                   &mt RGUI N1   &kp N2        &kp N3       &TD02            &TD05
-&trans     &trans  &trans    &kp UP     &lt 0 RET  &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 N0      &trans        &trans       &trans           &trans
+&trans     &trans  &trans    &kp UP     &lt 6 RET  &lt 7 SPACE    &lt 7 BACKSPACE  &lt 9 N0      &trans        &trans       &trans           &trans
                    &kp LEFT  &kp DOWN   &kp RIGHT                                  &trans        &trans        &trans
             >;
         };
 
         layer_6 {
             bindings = <
-&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U        &kp I       &kp O        &kp P
-&kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                        &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                         &mt RGUI N   &kp M        &TD01       &TD02        &TD03
-&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans       &trans      &trans       &trans
-                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans       &trans
+&trans         &kp F2   &kp F3          &kp F4          &kp F5                             &kp LS(N6)         &kp LS(N8)          &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
+&kp F6         &kp F7   &mt LALT F8     &mt LCTRL F9    &kp F10                            &kp LS(N4)         &mt (RCTRL) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
+&mt LSHFT F11  &kp F12  &trans          &trans          &kp LGUI                           &mt (RGUI) LS(N1)  &kp LBKT            &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
+&trans         &trans   &trans          &msc SCRL_UP    &trans           &trans    &trans  &trans             &trans              &trans             &trans        &trans
+                        &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT                    &trans             &trans              &trans
             >;
         };
 
         layer_7 {
             bindings = <
-&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U        &kp I       &kp O        &kp P
-&kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                        &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                         &mt RGUI N   &kp M        &TD01       &TD02        &TD03
-&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans       &trans      &trans       &trans
-                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans       &trans
+&kp Q        &kp W        &kp E           &kp R           &kp T                                &kp Y        &kp U        &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                          &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                           &mt RGUI N   &kp M        &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &kp BSPC  &kp ENTER    &trans       &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans       &trans       &trans
             >;
         };
 
         layer_8 {
             bindings = <
-&trans        &trans  &trans        &trans        &trans                                      &trans          &trans  &trans  &trans  &trans
-&out OUT_USB  &trans  &kp LALT      &kp LGUI      &trans                                      &trans          &trans  &trans  &trans  &out OUT_USB
-&kp LSHFT     &trans  &trans        &trans        &kp LCTRL                                   &bt BT_CLR      &trans  &trans  &trans  &bt BT_CLR_ALL
-&trans        &trans  &trans        &kp C_VOL_UP  &studio_unlock  &bootloader    &bootloader  &studio_unlock  &trans  &trans  &trans  &trans
-                      &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                                &trans          &trans  &trans
+&trans  &trans  &trans        &trans        &trans                          &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans        &trans        &trans                          &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans        &trans        &trans                          &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans        &kp C_VOL_UP  &trans        &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                    &trans  &trans  &trans
             >;
         };
 
