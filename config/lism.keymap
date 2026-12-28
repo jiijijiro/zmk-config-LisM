@@ -110,7 +110,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD04";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp KP_MINUS>, <&kp KP_PLUS>;
 
             tapping-term-ms = <300>;
         };
@@ -119,7 +119,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD05";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt RSHFT KP_SLASH>, <&kp KP_ASTERISK>;
 
             tapping-term-ms = <300>;
         };
@@ -144,6 +144,16 @@
 &mt LSHFT Z  &lt 0 X      &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
 &trans       &trans       &trans      &kp UP      &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans      &trans      &trans       &trans
                           &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
+            >;
+        };
+
+        layer_1 {
+            bindings = <
+&trans     &trans  &trans    &trans    &trans                                     &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
+&trans     &trans  &kp LALT  &kp LGUI  &trans                                     &mt LANG1 N4  &mt RGUI N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
+&kp LSHFT  &trans  &trans    &trans    &kp LCTRL                                  &mt RCTRL N1  &kp N2       &kp N3       &TD02            &TD05
+&trans     &trans  &trans    &kp UP    &lt 0 RET  &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 N0      &trans       &trans       &trans           &trans
+                   &kp LEFT  &kp DOWN  &kp RIGHT                                  &trans        &trans       &trans
             >;
         };
     };
