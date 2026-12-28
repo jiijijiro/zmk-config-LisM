@@ -296,11 +296,11 @@
 
         layer_1 {
             bindings = <
-&trans     &trans  &trans    &trans    &trans                                     &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
-&trans     &trans  &kp LALT  &kp LGUI  &trans                                     &mt LANG1 N4  &mt RGUI N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
-&kp LSHFT  &trans  &trans    &trans    &kp LCTRL                                  &mt RCTRL N1  &kp N2       &kp N3       &TD02            &TD05
-&trans     &trans  &trans    &kp UP    &lt 2 RET  &lt 3 SPACE    &lt 3 BACKSPACE  &lt 9 N0      &trans       &trans       &trans           &trans
-                   &kp LEFT  &kp DOWN  &kp RIGHT                                  &trans        &trans       &trans
+&TD06              &trans         &trans     &trans    &TD07                                                  &kp N7        &kp N8       &kp N9       &kp TAB          &kp ENTER
+&TD08              &TD09          &TD10      &TD11     &mt (LANG1) LC(PG_DN)                                  &mt LANG1 N4  &mt RGUI N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
+&mt (LSHFT) LC(Z)  &lt (2) LC(X)  &kp LC(C)  &TD12     &mt (LCTRL) LC(B)                                      &mt RCTRL N1  &kp N2       &kp N3       &TD02            &TD05
+&trans             &trans         &trans     &kp UP    &lt 2 RET              &lt 3 SPACE    &lt 3 BACKSPACE  &lt 9 N0      &trans       &trans       &trans           &trans
+                                  &kp LEFT   &kp DOWN  &kp RIGHT                                              &trans        &trans       &trans
             >;
         };
 
