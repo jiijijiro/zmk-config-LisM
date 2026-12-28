@@ -23,7 +23,7 @@
 
 // セントラルのリスナーを有効化し、deviceを紐付け
 &zip_temp_layer {
-    excluded-positions = <16 17 20 24>;
+    excluded-positions = <14 16 17 20>;
 };
 
 &central_listener {
@@ -32,7 +32,7 @@
 
     input-processors = 
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
-        <&zip_temp_layer 9 1500>;
+        <&zip_temp_layer 9 3000>;
 
     scroller {
         layers = <8>;
