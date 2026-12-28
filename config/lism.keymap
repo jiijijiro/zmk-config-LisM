@@ -135,6 +135,78 @@
 
             tapping-term-ms = <300>;
         };
+
+        TD07: TD07 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD07";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD08: TD08 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD08";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD09: TD09 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD09";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD10: TD10 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD10";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD11: TD11 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD11";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD12: TD12 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD12";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD13: TD13 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD13";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD14: TD14 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD14";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
     };
 
     combos {
