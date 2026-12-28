@@ -177,5 +177,45 @@
                           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans      &trans
             >;
         };
+
+        layer_4 {
+            bindings = <
+&lt 0 Q      &lt 0 W      &lt 0 E     &kp R        &kp T                                        &kp Y        &kp U        &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D  &mt LCTRL F  &mt LANG1 G                                  &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &lt 0 X      &kp C       &kp V        &mt LGUI B                                   &mt RGUI N   &kp M        &TD01       &TD02        &TD03
+&trans       &trans       &trans      &kp UP       &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans       &trans      &trans       &trans
+                          &kp LEFT    &kp DOWN     &kp RIGHT                                    &trans       &trans       &trans
+            >;
+        };
+
+        layer_5 {
+            bindings = <
+&trans     &trans  &trans    &trans     &trans                                     &kp N7        &kp N8        &kp N9       &kp TAB          &kp ENTER
+&trans     &trans  &kp LALT  &kp LCTRL  &trans                                     &mt LANG1 N4  &mt RCTRL N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
+&kp LSHFT  &trans  &trans    &trans     &kp LGUI                                   &mt RGUI N1   &kp N2        &kp N3       &TD02            &TD05
+&trans     &trans  &trans    &kp UP     &lt 0 RET  &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 N0      &trans        &trans       &trans           &trans
+                   &kp LEFT  &kp DOWN   &kp RIGHT                                  &trans        &trans        &trans
+            >;
+        };
+
+        layer_6 {
+            bindings = <
+&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U        &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                        &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                         &mt RGUI N   &kp M        &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans       &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans       &trans
+            >;
+        };
+
+        layer_7 {
+            bindings = <
+&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U        &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                        &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                         &mt RGUI N   &kp M        &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans       &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans       &trans
+            >;
+        };
     };
 };
