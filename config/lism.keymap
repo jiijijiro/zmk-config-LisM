@@ -262,11 +262,21 @@
         };
 
         combo09 {
+            bindings = <&kp PG_UP>;
+            key-positions = <3 13>;
+        };
+
+        combo10 {
+            bindings = <&kp PG_DN>;
+            key-positions = <14 4>;
+        };
+
+        combo11 {
             bindings = <&kp HOME>;
             key-positions = <3 4>;
         };
 
-        combo10 {
+        combo12 {
             bindings = <&kp END>;
             key-positions = <13 14>;
         };
