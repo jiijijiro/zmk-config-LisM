@@ -554,21 +554,21 @@
 
         layer_5 {
             bindings = <
-&trans     &trans  &trans    &trans     &trans                                     &kp N7        &kp N8        &kp N9       &kp TAB          &kp ENTER
-&trans     &trans  &kp LALT  &kp LCTRL  &trans                                     &mt LANG1 N4  &mt RCTRL N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
-&kp LSHFT  &trans  &trans    &trans     &kp LGUI                                   &mt RGUI N1   &kp N2        &kp N3       &TD02            &TD05
-&trans     &trans  &trans    &kp UP     &lt 6 RET  &lt 7 SPACE    &lt 7 BACKSPACE  &lt 9 N0      &trans        &trans       &trans           &trans
-                   &kp LEFT  &kp DOWN   &kp RIGHT                                  &trans        &trans        &trans
+&mo 6              &mo 7              &mo 8             &trans             &trans                                             &kp N7        &kp N8        &kp N9       &kp TAB          &kp ENTER
+&mt (CAPS) LG(A)   &mt (LANG2) LG(S)  &mt (LALT) LG(D)  &mt (LCTRL) LG(F)  &mt (LANG1) LG(A)                                  &mt LANG1 N4  &mt RCTRL N5  &mt RALT N6  &mt LANG2 COMMA  &TD04
+&mt (LSHFT) LG(Z)  &kp LG(X)          &kp LG(C)         &kp LG(V)          &mt (LGUI) LG(B)                                   &mt RGUI N1   &kp N2        &kp N3       &TD02            &TD05
+&trans             &trans             &trans            &kp UP             &lt 6 RET          &lt 7 SPACE    &lt 7 BACKSPACE  &lt 9 N0      &trans        &trans       &trans           &trans
+                                      &kp LEFT          &kp DOWN           &kp RIGHT                                          &trans        &trans        &trans
             >;
         };
 
         layer_6 {
             bindings = <
-&trans         &kp F2   &kp F3          &kp F4          &kp F5                             &kp LS(N6)         &kp LS(N8)          &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
-&kp F6         &kp F7   &mt LALT F8     &mt LCTRL F9    &kp F10                            &kp LS(N4)         &mt (RCTRL) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
-&mt LSHFT F11  &kp F12  &trans          &trans          &kp LGUI                           &mt (RGUI) LS(N1)  &kp LBKT            &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
-&trans         &trans   &trans          &msc SCRL_UP    &trans           &trans    &trans  &trans             &trans              &trans             &trans        &trans
-                        &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT                    &trans             &trans              &trans
+&ios03         &kp F2   &kp F3          &kp F4          &kp F5                                    &kp LS(N6)         &kp LS(N8)          &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
+&kp F6         &kp F7   &mt LALT F8     &mt LCTRL F9    &kp F10                                   &kp LS(N4)         &mt (RCTRL) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
+&mt LSHFT F11  &kp F12  &kp LG(LS(N4))  &ios02          &ios01                                    &mt (RGUI) LS(N1)  &kp LBKT            &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
+&trans         &trans   &trans          &msc SCRL_UP    &kp LG(LEFT)     &kp LG(RIGHT)    &ios04  &ios05             &trans              &trans             &trans        &trans
+                        &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT                           &trans             &trans              &trans
             >;
         };
 
@@ -577,7 +577,7 @@
 &kp Q        &kp W        &kp E           &kp R           &kp T                                &kp Y        &kp U        &kp I       &kp O        &kp P
 &kp A        &mt LANG2 S  &mt LALT D      &mt LCTRL F     &mt LANG1 G                          &mt LANG1 H  &mt RCTRL J  &mt RALT K  &mt LANG2 L  &TD00
 &mt LSHFT Z  &kp X        &kp C           &kp V           &mt LGUI B                           &mt RGUI N   &kp M        &TD01       &TD02        &TD03
-&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &kp BSPC  &kp ENTER    &trans       &trans      &trans       &trans
+&trans       &trans       &trans          &mmv MOVE_UP    &kp LC(LG(Q))    &ios00    &kp BSPC  &kp ENTER    &trans       &trans      &trans       &trans
                           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                      &trans       &trans       &trans
             >;
         };
