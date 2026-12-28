@@ -69,6 +69,69 @@
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+
+        TD00: TD00 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD00";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD01: TD01 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD01";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD02: TD02 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD02";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD03: TD03 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD03";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD04: TD04 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD04";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD05: TD05 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD05";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
+
+        TD06: TD06 {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD06";
+            #binding-cells = <0>;
+            bindings = <&none>, <&none>;
+
+            tapping-term-ms = <300>;
+        };
     };
 
     keymap {
@@ -77,8 +140,8 @@
         layer_0 {
             bindings = <
 &lt 0 Q      &lt 0 W      &lt 0 E     &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
-&kp A        &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LANG1 G                                  &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &trans
-&mt LSHFT Z  &lt 0 X      &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &trans      &trans       &trans
+&kp A        &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LANG1 G                                  &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &lt 0 X      &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
 &trans       &trans       &trans      &kp UP      &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans      &trans      &trans       &trans
                           &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
             >;
