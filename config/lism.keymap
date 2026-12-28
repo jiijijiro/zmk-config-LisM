@@ -635,7 +635,7 @@
         layer_5 {
             bindings = <
 &mo 6              &mo 7              &mo 8             &trans           &trans                                          &kp N7  &kp N8  &kp N9  &kp TAB          &kp ENTER
-&mt (LANG1) LG(A)  &mt (LANG2) LG(S)  &mt (LALT) LG(D)  &mt LCTRL PG_UP  &mt LGUI PG_DN                                  &kp H   &kp J   &kp K   &mt LANG2 COMMA  &TD05
+&mt (LANG1) LG(A)  &mt (LANG2) LG(S)  &mt (LALT) LG(D)  &mt LCTRL PG_UP  &mt LGUI PG_DN                                  &kp N4  &kp N5  &kp N6  &mt LANG2 COMMA  &TD05
 &mt (LSHFT) LG(Z)  &kp LG(X)          &kp LG(C)         &kp LG(V)        &kp LG(B)                                       &kp N1  &kp N2  &kp N3  &TD04            &TD06
 &trans             &trans             &trans            &kp UP           &lt 6 RET       &lt 7 SPACE    &lt 7 BACKSPACE  &kp N0  &trans  &trans  &trans           &trans
                                       &kp LEFT          &kp DOWN         &kp RIGHT                                       &trans  &trans  &trans
