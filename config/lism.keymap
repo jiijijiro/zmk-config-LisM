@@ -74,7 +74,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD00";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&us_minus>, <&us_plus>;
 
             tapping-term-ms = <300>;
         };
@@ -83,7 +83,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD01";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp COMMA>, <&us_semicolon>;
 
             tapping-term-ms = <300>;
         };
@@ -92,7 +92,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD02";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&kp PERIOD>, <&us_colon>;
 
             tapping-term-ms = <300>;
         };
@@ -101,7 +101,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "TD03";
             #binding-cells = <0>;
-            bindings = <&none>, <&none>;
+            bindings = <&mt RSHFT SLASH>, <&kp INT3>;
 
             tapping-term-ms = <300>;
         };
