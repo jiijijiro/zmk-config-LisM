@@ -221,11 +221,11 @@
 
         layer_8 {
             bindings = <
-&trans        &trans  &trans    &trans    &trans                                      &trans          &trans    &trans    &trans  &trans
-&out OUT_USB  &trans  &kp LALT  &kp LGUI  &trans                                      &trans          &kp RGUI  &kp RALT  &trans  &out OUT_USB
-&kp LSHFT     &trans  &trans    &trans    &kp LCTRL                                   &kp RCTRL       &trans    &trans    &trans  &kp RSHFT
-&trans        &trans  &trans    &trans    &studio_unlock  &bootloader    &bootloader  &studio_unlock  &trans    &trans    &trans  &trans
-                      &trans    &trans    &trans                                      &trans          &trans    &trans
+&trans        &trans  &trans        &trans        &trans                                      &trans          &trans    &trans    &trans  &trans
+&out OUT_USB  &trans  &kp LALT      &kp LGUI      &trans                                      &trans          &kp RGUI  &kp RALT  &trans  &out OUT_USB
+&kp LSHFT     &trans  &trans        &trans        &kp LCTRL                                   &kp RCTRL       &trans    &trans    &trans  &kp RSHFT
+&trans        &trans  &trans        &kp C_VOL_UP  &studio_unlock  &bootloader    &bootloader  &studio_unlock  &trans    &trans    &trans  &trans
+                      &kp C_BRI_DN  &kp C_VOL_DN  &kp C_BRI_UP                                &trans          &trans    &trans
             >;
         };
 
