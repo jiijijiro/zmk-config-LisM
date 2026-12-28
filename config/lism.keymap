@@ -156,27 +156,56 @@
         };
 
         combo03 {
+            bindings = <&tog 1>;
+            key-positions = <15 16>;
+            layers = <0 1>;
+        };
+
+        combo04 {
+            bindings = <&tog 5>;
+            key-positions = <15 16>;
+            layers = <4 5>;
+        };
+
+        combo05 {
             bindings = <&lt (8) LA(LEFT)>;
             key-positions = <16 17>;
             layers = <0 1>;
         };
 
-        combo04 {
+        combo06 {
             bindings = <&lt (8) LA(RIGHT_BRACKET)>;
             key-positions = <16 17>;
             layers = <4 5>;
         };
 
-        combo05 {
-            bindings = <&tog 1>;
-            key-positions = <8 9>;
-            layers = <0 1>;
+        combo07 {
+            bindings = <&mc00>;
+            key-positions = <17 18>;
         };
 
-        combo06 {
-            bindings = <&tog 5>;
-            key-positions = <8 9>;
-            layers = <4 5>;
+        combo08 {
+            bindings = <&kp DEL>;
+            key-positions = <0 10>;
+        };
+
+        combo09 {
+            bindings = <&kp HOME>;
+            key-positions = <3 4>;
+        };
+
+        combo10 {
+            bindings = <&kp END>;
+            key-positions = <13 14>;
+        };
+    };
+
+    macros {
+        mc00: mc00 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp LS(N8) &kp LS(N9) &kp LEFT>;
+            label = "MC00";
         };
     };
 
