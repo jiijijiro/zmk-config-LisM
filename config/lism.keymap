@@ -6,6 +6,7 @@
 #include <dt-bindings/zmk_behavior_default_layer/default_layer.h>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/pointing.h>
 
 &mt {
     tapping-term-ms = <300>;
@@ -159,21 +160,21 @@
 
         layer_2 {
             bindings = <
-&trans         &kp F2   &kp F3       &kp F4       &kp F5                       &kp LS(N6)          &kp LS(N8)         &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
-&kp F6         &kp F7   &mt LALT F8  &mt LGUI F9  &kp F10                      &kp LS(N4)          &mt (RGUI) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
-&mt LSHFT F11  &kp F12  &trans       &trans       &kp LCTRL                    &mt (RCTRL) LS(N1)  &kp LBKT           &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
-&trans         &trans   &trans       &trans       &trans     &trans    &trans  &trans              &trans             &trans             &trans        &trans
-                        &trans       &trans       &trans                       &trans              &trans             &trans
+&trans         &kp F2   &kp F3          &kp F4          &kp F5                             &kp LS(N6)          &kp LS(N8)         &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
+&kp F6         &kp F7   &mt LALT F8     &mt LGUI F9     &kp F10                            &kp LS(N4)          &mt (RGUI) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
+&mt LSHFT F11  &kp F12  &trans          &trans          &kp LCTRL                          &mt (RCTRL) LS(N1)  &kp LBKT           &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
+&trans         &trans   &trans          &msc SCRL_UP    &trans           &trans    &trans  &trans              &trans             &trans             &trans        &trans
+                        &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT                    &trans              &trans             &trans
             >;
         };
 
         layer_3 {
             bindings = <
-&kp Q        &kp W        &kp E       &kp R       &kp T                                        &kp Y        &kp U       &kp I       &kp O        &kp P
-&kp A        &mt LANG2 S  &mt LALT D  &mt LGUI F  &mt LANG1 G                                  &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
-&mt LSHFT Z  &kp X        &kp C       &kp V       &mt LCTRL B                                  &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
-&trans       &trans       &trans      &kp UP      &lt 0 RET    &lt 0 SPACE    &lt 0 BACKSPACE  &lt 0 RET    &trans      &trans      &trans       &trans
-                          &kp LEFT    &kp DOWN    &kp RIGHT                                    &trans       &trans      &trans
+&kp Q        &kp W        &kp E           &kp R           &kp T                              &kp Y        &kp U       &kp I       &kp O        &kp P
+&kp A        &mt LANG2 S  &mt LALT D      &mt LGUI F      &mt LANG1 G                        &mt LANG1 H  &mt RGUI J  &mt RALT K  &mt LANG2 L  &TD00
+&mt LSHFT Z  &kp X        &kp C           &kp V           &mt LCTRL B                        &mt RCTRL N  &kp M       &TD01       &TD02        &TD03
+&trans       &trans       &trans          &mmv MOVE_UP    &trans           &trans    &trans  &trans       &trans      &trans      &trans       &trans
+                          &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT                    &trans       &trans      &trans
             >;
         };
     };
