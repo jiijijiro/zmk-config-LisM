@@ -159,11 +159,11 @@
 
         layer_2 {
             bindings = <
-&trans   &kp F2   &kp F3  &kp F4  &kp F5                     &kp N6  &kp N8    &kp N9     &kp RBKT  &trans
-&kp F6   &kp F7   &kp F8  &kp F9  &kp F10                    &kp N4  &kp N5    &kp EQUAL  &kp RBKT  &trans
-&kp F11  &kp F12  &trans  &trans  &trans                     &kp N1  &kp LBKT  &kp N3     &kp LBKT  &kp EQUAL
-&trans   &trans   &trans  &trans  &trans   &trans    &trans  &trans  &trans    &trans     &trans    &trans
-                  &trans  &trans  &trans                     &trans  &trans    &trans
+&trans         &kp F2   &kp F3       &kp F4       &kp F5                       &kp LS(N6)          &kp LS(N8)         &kp LS(N9)         &kp LS(RBKT)  &kp LS(NON_US_HASH)
+&kp F6         &kp F7   &mt LALT F8  &mt LGUI F9  &kp F10                      &kp LS(N4)          &mt (RGUI) LS(N5)  &mt (RALT) LS(N6)  &kp RBKT      &kp NON_US_HASH
+&mt LSHFT F11  &kp F12  &trans       &trans       &kp LCTRL                    &mt (RCTRL) LS(N1)  &kp LBKT           &kp LS(N3)         &kp LS(LBKT)  &mt (RSHFT) LS(EQUAL)
+&trans         &trans   &trans       &trans       &trans     &trans    &trans  &trans              &trans             &trans             &trans        &trans
+                        &trans       &trans       &trans                       &trans              &trans             &trans
             >;
         };
     };
