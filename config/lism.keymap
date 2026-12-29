@@ -281,14 +281,14 @@
 
         combo05 {
             bindings = <&lt (8) LA(LEFT)>;
-            key-positions = <17 18>;
-            layers = <0 1>;
+            key-positions = <17 16>;
+            layers = <0 1 9>;
         };
 
         combo06 {
             bindings = <&lt (8) LA(RIGHT_BRACKET)>;
-            key-positions = <17 18>;
-            layers = <4 5>;
+            key-positions = <17 16>;
+            layers = <4 5 9>;
         };
 
         combo07 {
